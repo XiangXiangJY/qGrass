@@ -2,7 +2,7 @@
 
 Data and Supporting Information for the paper *A Quantum-Accelerated Grassmannian Framework for Data Analysis*.
 
-- `Supporting Information.pdf`: Supporting Information of the paper
+- `Supporting information.pdf`: Supporting Information of the paper
 - `synthetic_point_clouds/`: data for the synthetic example
 
 ## Synthetic point clouds
