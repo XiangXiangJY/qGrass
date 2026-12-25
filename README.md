@@ -1,7 +1,6 @@
 # qGrass
 
-Data for the synthetic example of the paper *Quantum-Accelerated Grassmannian Frameworks for Data Analysis*
-(manuscript in preparation).
+Data for the synthetic example of the paper *Quantum-Accelerated Grassmannian Frameworks for Data Analysis*.
 
 ## Synthetic point clouds
 
